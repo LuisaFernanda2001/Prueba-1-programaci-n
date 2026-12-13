@@ -1,0 +1,176 @@
+.mario3 {
+  display: flex;
+  width: fit-content;
+  transition: all 0.5s ease;
+}
+.mario3:hover {
+  animation: movimiento 2s;
+}
+
+
+.mario3 > div {
+  display: flex;
+  flex-direction: column;
+}
+
+.mario3 > div > div {
+  width: 10px; 
+  height: 10px;
+ 
+}
+
+
+.mario3 .C2 .R6 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C2 .R7 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C2 .R8 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C2 .R12 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C2 .R13 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C3 .R5 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C3 .R6 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C3 .R7 { background-color: rgba(251, 169, 121, 1); }
+.mario3 .C3 .R8 { background-color: rgba(228, 99, 93, 1); }
+.mario3 .C3 .R9 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C3 .R11 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C3 .R12 { background-color: rgba(40, 54, 125, 1); }
+.mario3 .C3 .R13 { background-color: rgba(43, 60, 150, 1); }
+.mario3 .C3 .R14 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C3 .R15 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C4 .R4 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C4 .R5 { background-color: rgba(195, 4, 20, 1); }
+.mario3 .C4 .R6 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C4 .R7 { background-color: rgba(251, 169, 121, 1); }
+.mario3 .C4 .R8 { background-color: rgba(228, 99, 93, 1); }
+.mario3 .C4 .R9 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C4 .R10 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C4 .R11 { background-color: rgba(49, 69, 169, 1); }
+.mario3 .C4 .R12 { background-color: rgba(116, 140, 230, 1); }
+.mario3 .C4 .R13 { background-color: rgba(43, 60, 150, 1); }
+.mario3 .C4 .R14 { background-color: rgba(255, 255, 255, 1); }
+.mario3 .C4 .R15 { background-color: rgba(255, 255, 255, 1); }
+.mario3 .C4 .R16 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C4 .R17 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C5 .R3 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C5 .R4 { background-color: rgba(195, 4, 20, 1); }
+.mario3 .C5 .R5 { background-color: rgba(195, 4, 20, 1); }
+.mario3 .C5 .R6 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C5 .R7 { background-color: rgba(251, 169, 121, 1); }
+.mario3 .C5 .R8 { background-color: rgba(228, 99, 93, 1); }
+.mario3 .C5 .R9 { background-color: rgba(228, 99, 93, 1); }
+.mario3 .C5 .R10 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C5 .R11 { background-color: rgba(47, 67, 166, 1); }
+.mario3 .C5 .R12 { background-color: rgba(116, 140, 230, 1); }
+.mario3 .C5 .R13 { background-color: rgba(43, 60, 150, 1); }
+.mario3 .C5 .R14 { background-color: rgba(255, 255, 255, 1); }
+.mario3 .C5 .R15 { background-color: rgba(255, 255, 255, 1); }
+.mario3 .C5 .R16 { background-color: rgba(162, 90, 33, 1); }
+.mario3 .C5 .R17 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C6 .R3 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C6 .R4 { background-color: rgba(195, 4, 20, 1); }
+.mario3 .C6 .R5 { background-color: rgba(195, 4, 20, 1); }
+.mario3 .C6 .R6 { background-color: rgba(228, 99, 93, 1); }
+.mario3 .C6 .R7 { background-color: rgba(1, 0, 1, 1); }
+.mario3 .C6 .R8 { background-color: rgba(40, 14, 13, 1); }
+.mario3 .C6 .R9 { background-color: rgba(228, 99, 93, 1); }
+.mario3 .C6 .R10 { background-color: rgba(228, 99, 93, 1); }
+.mario3 .C6 .R11 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C6 .R12 { background-color: rgba(43, 60, 150, 1); }
+.mario3 .C6 .R13 { background-color: rgba(43, 60, 150, 1); }
+.mario3 .C6 .R14 { background-color: rgba(255, 255, 255, 1); }
+.mario3 .C6 .R15 { background-color: rgba(255, 255, 255, 1); }
+.mario3 .C6 .R16 { background-color: rgba(163, 86, 22, 1); }
+.mario3 .C6 .R17 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C7 .R3 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C7 .R4 { background-color: rgba(195, 4, 20, 1); }
+.mario3 .C7 .R5 { background-color: rgba(195, 4, 20, 1); }
+.mario3 .C7 .R6 { background-color: rgba(228, 99, 93, 1); }
+.mario3 .C7 .R7 { background-color: rgba(228, 99, 93, 1); }
+.mario3 .C7 .R8 { background-color: rgba(251, 169, 121, 1); }
+.mario3 .C7 .R9 { background-color: rgba(251, 169, 121, 1); }
+.mario3 .C7 .R10 { background-color: rgba(228, 99, 93, 1); }
+.mario3 .C7 .R11 { background-color: rgba(195, 4, 20, 1); }
+.mario3 .C7 .R12 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C7 .R13 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C7 .R14 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C7 .R15 { background-color: rgba(165, 83, 9, 1); }
+.mario3 .C7 .R16 { background-color: rgba(164, 81, 11, 1); }
+.mario3 .C7 .R17 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C8 .R3 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C8 .R4 { background-color: rgba(195, 4, 20, 1); }
+.mario3 .C8 .R5 { background-color: rgba(195, 4, 20, 1); }
+.mario3 .C8 .R6 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C8 .R7 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C8 .R8 { background-color: rgba(251, 169, 121, 1); }
+.mario3 .C8 .R9 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C8 .R10 { background-color: rgba(228, 99, 93, 1); }
+.mario3 .C8 .R11 { background-color: rgba(43, 60, 150, 1); }
+.mario3 .C8 .R12 { background-color: rgba(195, 4, 20, 1); }
+.mario3 .C8 .R13 { background-color: rgba(195, 4, 20, 1); }
+.mario3 .C8 .R14 { background-color: rgba(195, 4, 20, 1); }
+.mario3 .C8 .R15 { background-color: rgba(230, 127, 68, 1); }
+.mario3 .C8 .R16 { background-color: rgba(230, 127, 68, 1); }
+.mario3 .C8 .R17 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C9 .R3 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C9 .R4 { background-color: rgba(238, 37, 62, 1); }
+.mario3 .C9 .R5 { background-color: rgba(195, 4, 20, 1); }
+.mario3 .C9 .R6 { background-color: rgba(228, 99, 93, 1); }
+.mario3 .C9 .R7 { background-color: rgba(251, 169, 121, 1); }
+.mario3 .C9 .R8 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C9 .R9 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C9 .R10 { background-color: rgba(228, 99, 93, 1); }
+.mario3 .C9 .R11 { background-color: rgba(43, 60, 150, 1); }
+.mario3 .C9 .R12 { background-color: rgba(43, 60, 150, 1); }
+.mario3 .C9 .R13 { background-color: rgba(195, 4, 20, 1); }
+.mario3 .C9 .R14 { background-color: rgba(255, 255, 255, 1); }
+.mario3 .C9 .R15 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C9 .R16 { background-color: rgba(238, 198, 48, 1); }
+.mario3 .C9 .R17 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C10 .R3 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C10 .R4 { background-color: rgba(238, 37, 63, 1); }
+.mario3 .C10 .R5 { background-color: rgba(195, 4, 20, 1); }
+.mario3 .C10 .R6 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C10 .R7 { background-color: rgba(251, 169, 121, 1); }
+.mario3 .C10 .R8 { background-color: rgba(228, 99, 93, 1); }
+.mario3 .C10 .R9 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C10 .R10 { background-color: rgba(228, 99, 93, 1); }
+.mario3 .C10 .R11 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C10 .R12 { background-color: rgba(43, 60, 150, 1); }
+.mario3 .C10 .R13 { background-color: rgba(195, 4, 20, 1); }
+.mario3 .C10 .R14 { background-color: rgba(195, 4, 20, 1); }
+.mario3 .C10 .R15 { background-color: rgba(195, 4, 20, 1); }
+.mario3 .C10 .R16 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C10 .R17 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C11 .R4 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C11 .R5 { background-color: rgba(195, 4, 20, 1); }
+.mario3 .C11 .R6 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C11 .R7 { background-color: rgba(251, 169, 121, 1); }
+.mario3 .C11 .R8 { background-color: rgba(228, 99, 93, 1); }
+.mario3 .C11 .R9 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C11 .R12 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C11 .R13 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C11 .R14 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C11 .R15 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C12 .R4 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C12 .R5 { background-color: rgba(195, 4, 20, 1); }
+.mario3 .C12 .R6 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C12 .R7 { background-color: rgba(251, 169, 121, 1); }
+.mario3 .C12 .R8 { background-color: rgba(228, 99, 93, 1); }
+.mario3 .C12 .R9 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C13 .R5 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C13 .R7 { background-color: rgba(0, 0, 0, 1); }
+.mario3 .C13 .R8 { background-color: rgba(0, 0, 0, 1); }
+
+
+
+@keyframes movimiento {
+  0% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-30px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}
